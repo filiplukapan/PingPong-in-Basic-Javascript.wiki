@@ -1,3 +1,3 @@
 This is basic PingPong in JavaScript. 
 
-![](https://imgur.com/B0IGurz)
+![](https://i.imgur.com/B0IGurz.png)
